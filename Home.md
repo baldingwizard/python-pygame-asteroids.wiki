@@ -6,4 +6,4 @@ To run, simply install Python and pygame then run 'python asteroids.py'.
 
 Enjoy!
 
-![Asteroids demo](asteroids demo.gif)
+![Asteroids demo](https://raw.githubusercontent.com/baldingwizard/python-pygame-asteroids/master/asteroids%20demo.gif)
