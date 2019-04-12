@@ -9,8 +9,7 @@ Enjoy!
 ![Asteroids demo](https://raw.githubusercontent.com/baldingwizard/python-pygame-asteroids/master/asteroids%20demo.gif)
 
 ## Installation Notes
-1) Install Python3 from www.python.org
-Ensure to select option to add it to your path - this makes running 'python' from the command shell much simpler.
+1) Install Python3 from [http://www.python.org](www.python.org) (Ensure to select option to add it to your path - this makes running 'python' from the command shell much simpler)
 
 2) In a command shell run `python -m pip install -U pygame --user` to install pygame.
 
