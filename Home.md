@@ -13,6 +13,6 @@ Enjoy!
 
 2) In a command shell run `python -m pip install -U pygame --user` to install pygame.
 
-3) Download and unzip 'asteroids.zip'.
+3) Download and unzip [asteroids.zip](https://github.com/baldingwizard/python-pygame-asteroids/raw/master/asteroids.zip)'asteroids.zip'.
 
 4) In a command shell, run `python asteroids.py` while in the asteroids directory.
