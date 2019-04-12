@@ -5,3 +5,5 @@ Not much in the wiki yet.... this is a python game I put together while learning
 To run, simply install Python and pygame then run 'python asteroids.py'.
 
 Enjoy!
+
+![Asteroids demo](asteroids demo.gif)
